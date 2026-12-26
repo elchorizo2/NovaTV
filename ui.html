@@ -11,7 +11,7 @@
 <button id="publish" hidden style="width:100%;margin-bottom:14px;background:#caf886;color:#101316">Appliquer à ma télé</button><section id="rows"></section></main>
 <footer><div class="grow" id="msg" aria-live="polite"></div><button id="bulk">Tout retirer</button><button id="download">Exporter M3U</button></footer>
 <script>
-const data=/*CATALOG*/null, $=id=>document.getElementById(id),items=[...data.live,...data.vod],uid=r=>r.key||r.url, norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const data=/*CATALOG*/null, $=id=>document.getElementById(id),items=[...data.live,...data.vod,...(data.extra||[])],uid=r=>r.key||r.url, norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 let saved={};try{saved=JSON.parse(localStorage.novatv||'{}')}catch{}
 let fav=new Set(saved.fav||[]),off=new Set(saved.off||[]),mode='Direct',visible=[];
 $('status').textContent='Sélection du '+new Date(data.date).toLocaleDateString('fr-FR');
@@ -32,7 +32,7 @@ $('search').oninput=$('group').onchange=render;
 $('bulk').onclick=()=>{let add=visible.every(r=>off.has(uid(r)));for(let r of visible)add?off.delete(uid(r)):off.add(uid(r));render()};
 $('reset').onclick=()=>{if(confirm('Rétablir toutes les chaînes et effacer les favoris ?')){fav.clear();off.clear();mode='Direct';$('search').value=$('group').value='';render()}};
 function save(name,body){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'application/octet-stream'}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
-$('download').onclick=()=>{let out=['#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz"'];for(let r of items.filter(r=>!off.has(uid(r))).sort((a,b)=>fav.has(uid(b))-fav.has(uid(a))))out.push('#EXTINF:-1 '+(r.num?'tvg-chno="'+r.num+'" ':'')+'tvg-id="'+(r.epg||'')+'" tvg-logo="'+r.logo+'" group-title="'+(fav.has(uid(r))?'Favoris':r.group)+'",'+r.name,r.url);save('Ma-NovaTV.m3u',out.join('\n')+'\n')};
+$('download').onclick=()=>{let out=['#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz"'];for(let r of items.filter(r=>!off.has(uid(r))).sort((a,b)=>fav.has(uid(b))-fav.has(uid(a))))out.push('#EXTINF:-1 '+(r.num?'tvg-chno="'+r.num+'" ':'')+'tvg-id="'+(r.epg||'')+'" tvg-logo="'+r.logo+'" group-title="'+(fav.has(uid(r))?'Favoris':r.num?r.group:'VOD')+'",'+r.name,r.url);save('Ma-NovaTV.m3u',out.join('\n')+'\n')};
 $('config').onclick=()=>save('selection.json',JSON.stringify({favoris:[...fav].filter(k=>!k.startsWith('https:')),masquer:[...off].filter(k=>!k.startsWith('https:')),groupes_masques:[]},null,2));render();
 const token=location.hash.slice(1);
 if(location.protocol==='http:'&&token.length===22){

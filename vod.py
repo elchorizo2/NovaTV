@@ -20,5 +20,8 @@ def selection():
         add('Sherlock Holmes (1954) · E%02d · VO'%n,'https://archive.org/download/Sherlock_Holmes_1954/S%02d.mp4'%n,'Sherlock Holmes','https://archive.org/services/img/Sherlock_Holmes_1954')
     return films
 def valid(row):
-    p=subprocess.run(['curl','-q','-fsSIL','--proto','=https','--max-time','14','-w','%{http_code} %{content_type}', '-o','/dev/null',row['url']],capture_output=True)
-    return p.stdout.startswith((b'200 video/',b'206 video/'))
+    args=['curl','-q','-fsSL','--proto','=https','--max-time','20','-r','0-255',row['url']]
+    with subprocess.Popen(args,stdout=subprocess.PIPE,stderr=subprocess.DEVNULL) as p:
+        data=p.stdout.read(256)
+        p.stdout.close()
+    return b'ftyp' in data

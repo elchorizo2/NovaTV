@@ -13,7 +13,10 @@ def read(name):
     assert urls and len(set(urls))==len(urls)
     assert all(u.startswith('https://') and not re.search(r'[\s"<>]',u) for u in urls)
     return urls
-assert read('novatv')==read('direct')+read('vod')
+assert set(read('novatv'))==set(read('direct')+read('vod'))
+assert Path('novatv.m3u').read_text().count('group-title="VOD"')==len(movies)
+assert len(d['extra'])==len({r['num'] for r in d['extra']})
+assert all(r['test']==2 for r in live)
 assert read('vod')==[r['url'] for r in movies]
 assert read('tnt')==[r['url'] for r in live if r['group']=='TNT']
 assert '/*CATALOG*/null' not in Path('index.html').read_text()

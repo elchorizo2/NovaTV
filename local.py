@@ -13,7 +13,7 @@ IP=address()
 TOKEN=secrets.token_urlsafe(16)
 def personal():
     d=json.loads(Path('catalogue.json').read_text())
-    rows=d['live']+d['vod']
+    rows=d['live']+d['vod']+d.get('extra',[])
     prefs=Path('.local.json')
     if prefs.exists():
         p=json.loads(prefs.read_text())

@@ -4,8 +4,18 @@
 
 https://raw.githubusercontent.com/elchorizo2/NovaTV/main/novatv.m3u
 
+## Accès rapide
+
+Dans la liste principale, VOD suit la TNT. Le groupe Secours propose des variantes quand une autre source répond. TF1 privilégie le flux adaptatif Redge. Canal+ en clair dépend des plages de diffusion en clair. Les liens de secours sont à choisir manuellement.
+
+- [VOD uniquement](https://raw.githubusercontent.com/elchorizo2/NovaTV/main/vod.m3u)
+- [Direct uniquement](https://raw.githubusercontent.com/elchorizo2/NovaTV/main/direct.m3u)
+- [TNT uniquement](https://raw.githubusercontent.com/elchorizo2/NovaTV/main/tnt.m3u)
+
+Après une mise à jour, actualise la playlist dans le lecteur. Un groupe M3U ne garantit pas la création d’un onglet Films ou Séries.
+
 ## Sur Android TV
-Dans TiviMate, ajoute une playlist M3U. Choisis le fichier novatv.m3u copié sur la TV ou sur une clé USB. Utilise direct.m3u pour les chaînes seules, tnt.m3u pour les principales ou vod.m3u pour les vidéos. Si ton lecteur ne propose pas de rubrique vidéo, cherche les groupes VOD en fin de liste ou ouvre vod.m3u dans VLC. La langue des classiques varie. Les épisodes de Sherlock Holmes sont en VO.
+Dans TiviMate, ajoute une playlist M3U. Choisis le fichier novatv.m3u copié sur la TV ou sur une clé USB. Utilise direct.m3u pour les chaînes seules, tnt.m3u pour les principales ou vod.m3u pour les vidéos. Si ton lecteur ne propose pas de rubrique vidéo, cherche le groupe VOD après la TNT ou ouvre vod.m3u dans VLC. La langue des classiques varie. Les épisodes de Sherlock Holmes sont en VO.
 
 Le guide est partiel. Si le lecteur ignore le guide intégré, ajoute cette source XMLTV dans les réglages EPG et affecte-la à la playlist.
 
@@ -25,7 +35,7 @@ Toute personne du réseau peut lire la sélection. Garde le lien iPhone privé. 
 ## Mise à jour
 Le fichier copié est fixe. Pour le reconstruire, lance `python3 build.py` puis `python3 tests.py` depuis le dossier. GitHub Actions peut le faire toutes les six heures si le projet est publié avec .github/workflows/actualiser.yml et les droits en écriture. Les horaires peuvent varier. Utilise alors le lien Raw de novatv.m3u. L’export selection.json personnalise uniquement les directs à la prochaine construction. Toute sélection envoyée dans un dépôt public sera visible.
 
-Le générateur filtre et dédoublonne les annuaires puis privilégie la résolution annoncée jusqu’à 1080p. Il vérifie les listes HLS et le type vidéo déclaré des MP4. Un contrôle réussi ne garantit ni le décodage ni la disponibilité en France. Si trop de chaînes disparaissent, la publication s’arrête. Certains diffuseurs imposent des restrictions géographiques ou horaires. Utilise uniquement les flux auxquels tu as droit.
+Le générateur filtre et dédoublonne les annuaires puis privilégie la résolution annoncée jusqu’à 1080p. Il vérifie les listes HLS et la signature de fichier MP4 dans les premiers octets. Un contrôle réussi ne garantit ni le décodage ni la disponibilité en France. Si trop de chaînes disparaissent, la publication s’arrête. Certains diffuseurs imposent des restrictions géographiques ou horaires. Utilise uniquement les flux auxquels tu as droit.
 
 ## Sources
 - [ParaTV](https://github.com/Paradise-91/ParaTV) et [Pluto FR](https://github.com/BuddyChewChew/app-m3u-generator)

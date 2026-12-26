@@ -81,15 +81,17 @@ GUIDE['techco']='TECH.and.CO.fr'
 def playlist(rows):
     lines=['#EXTM3U x-tvg-url="'+EPG+'"']
     for r in rows:
-        meta=' '.join(k+'="'+str(v)+'"' for k,v in [('tvg-chno',r.get('num')),('tvg-id',r.get('epg')),('tvg-logo',r.get('logo')),('group-title',r['group'])] if v)
+        meta=' '.join(k+'="'+str(v)+'"' for k,v in [('tvg-chno',r.get('num')),('tvg-id',r.get('epg')),('tvg-logo',r.get('logo')),('group-title',r['group'] if r.get('num') or r['group']=='Favoris' else 'VOD')] if v)
         lines.extend(['#EXTINF:-1 '+meta+','+r['name'],r['url']])
     return '\n'.join(lines)+'\n'
 def choose(c,status):
     rows=[];used=set()
     for k,options in c.items():
-        viable=[r for r in options.values() if status.get(r['url']) and r['url'] not in used]
+        viable=[r for r in options.values() if status.get(r['url'])==2 and r['url'] not in used]
         if not viable:continue
-        row=max(viable,key=lambda r:(min(r['res'],1080),status[r['url']],r['src']=='all'))
+        def rank(r):
+            return (status[r['url']], k=='tf1' and 'cdn-redge.media/' in r['url'],min(r['res'],1080),r['src']=='adap' if k!='canal+enclair' else r['src']=='all')
+        row=max(viable,key=rank)
         row['test']=status[row['url']]
         row['epg']=GUIDE.get(k,'')
         row['key']=k
@@ -99,6 +101,23 @@ def choose(c,status):
         for j,r in enumerate(sorted([a for a in rows if a['group']==grp],key=lambda t:t['key'])):
             r['num']=TNT.index(r['name'])+1 if grp=='TNT' else i*100+j+1
     return sorted(rows,key=lambda t:t['num'])
+def alternatives(selected,c,states):
+    result=[]
+    taken={r['url'] for r in selected}
+    for r in selected:
+        k=r['key']
+        if r['group']!='TNT' and k!='canal+enclair':continue
+        options=[t for u,t in c.get(k,{}).items() if states.get(u)==2 and u not in taken and (urlparse(u).hostname!=urlparse(r['url']).hostname or k=='canal+enclair')]
+        if not options:continue
+        alt=max(options,key=lambda t:(t['src']=='adap',t['res']))
+        taken.add(alt['url'])
+        result.append(dict(r,url=alt['url'],name=r['name']+' • secours',group='Secours',num=2000+r['num'],key=k+'-alt',res=alt['res'],src=alt['src']))
+    return result
+
+def combined(selected,movies,extra):
+    at=next((i for i,r in enumerate(selected) if r['group']!='TNT'),len(selected))
+    return selected[:at]+movies+selected[at:]+extra
+
 def save(path,data):
     f=Path(path); tmp=f.with_suffix(f.suffix+'.tmp')
     tmp.write_text(data,encoding='utf8');tmp.replace(f)
@@ -110,7 +129,7 @@ def build():
     c=collect(inputs)
     urls=list(dict.fromkeys(u for opts in c.values() for u in opts))
     states=check(urls)
-    retry=[u for vs in c.values() if not any(states[t] for t in vs) for u in vs if vs[u]['group'] in ['TNT','Régions','Généralistes','Sport']]
+    retry=[u for vs in c.values() if not any(states.get(t,0) for t in vs) for u in vs if vs[u]['group'] in ['TNT','Régions','Généralistes','Sport']]
     states.update(check(retry))
     with ThreadPoolExecutor(5) as pool:
         items=vod.selection()
@@ -119,6 +138,9 @@ def build():
     previous=json.loads(Path('catalogue.json').read_text()) if Path('catalogue.json').exists() else {}
     old=previous.get('live',[])
     ntnt=sum(r['group']=='TNT' for r in live)
+    if not {'tf1','canal+enclair'} <= {r['key'] for r in live}:raise SystemExit('TF1 ou Canal+ en clair indisponible, conservation de la version précédente')
+    if any(r['key']=='tf1' and 'cdn-redge.media/' in r['url'] for r in old) and not any(r['key']=='tf1' and 'cdn-redge.media/' in r['url'] for r in live):
+        raise SystemExit('Source principale TF1 indisponible, conservation des deux accès précédents')
     if len(live)<max(30,len(old)*0.7) or ntnt<max(12,sum(r['group']=='TNT' for r in old)-3):raise SystemExit('Sources dégradées, publication annulée')
     if len(movies)<len(previous.get('vod',[]))*.6:movies=previous['vod']
     prefs=json.loads(Path('selection.json').read_text())
@@ -126,9 +148,10 @@ def build():
     fav=prefs['favoris']
     selected.sort(key=lambda r:fav.index(r['key']) if r['key'] in fav else len(fav))
     if not selected:raise ValueError('Sélection vide')
-    for path,rows in [('direct',selected),('novatv',selected+movies),('vod',movies),('tnt',[r for r in live if r['group']=='TNT'])]:
+    extra=alternatives(selected,c,states)
+    for path,rows in [('direct',selected+extra),('novatv',combined(selected,movies,extra)),('vod',movies),('tnt',[r for r in live if r['group']=='TNT'])]:
         if rows:save(path+'.m3u',playlist(rows))
-    catalog=dict(date=datetime.datetime.now(datetime.timezone.utc).isoformat(),live=live,vod=movies,checked=sum(u in states for u in urls))
+    catalog=dict(date=datetime.datetime.now(datetime.timezone.utc).isoformat(),live=live,extra=extra,vod=movies,checked=sum(u in states for u in urls))
     save('catalogue.json',json.dumps(catalog,ensure_ascii=False,separators=(',',':')))
     save('index.html',Path('ui.html').read_text().replace('/*CATALOG*/null',json.dumps(catalog,ensure_ascii=False).replace('<','\\u003c')))
     print(len(live),'directs',ntnt,'TNT',len(movies),'VOD',catalog['checked'],'testés')
