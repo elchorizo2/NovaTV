@@ -1,0 +1,29 @@
+name: NovaTV
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '21 */6 * * *'
+  push:
+    paths: ['selection.json', 'build.py', 'probe.py', 'vod.py', 'ui.html']
+permissions:
+  contents: write
+concurrency:
+  group: novatv
+  cancel-in-progress: false
+jobs:
+  actualiser:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py
+      - run: python3 tests.py
+      - name: Publier après validation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add direct.m3u tnt.m3u novatv.m3u vod.m3u catalogue.json index.html
+          git diff --cached --quiet && exit 0
+          git commit -m "Actualiser la sélection NovaTV"
+          git push

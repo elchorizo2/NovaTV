@@ -1,0 +1,42 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NovaTV · Ma sélection</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101316;color:#f4f6f7;font:15px system-ui;--lime:#caf886;--muted:#a5afb8}main{max-width:970px;margin:auto;padding:0 20px 116px}header,.row,footer,nav,.line{display:flex;align-items:center;gap:12px}header{padding:24px 0;border-bottom:1px solid #32363b;justify-content:space-between}b{letter-spacing:-.7px;font-size:23px}em{color:var(--lime);font-style:normal}small,p{color:var(--muted);font-size:13px;line-height:1.55}h1{font-size:clamp(30px,5vw,46px);margin:28px 0 2px;letter-spacing:-1.6px}p{margin:5px 0 18px}button,input,select{font:inherit;border:1px solid #363c42;border-radius:12px;padding:12px;color:inherit;background:#1a1e22;cursor:pointer}input{width:100%;min-width:0}select{max-width:44%}nav{overflow:auto;padding:15px 0;gap:7px}nav button{white-space:nowrap;font-size:14px;border-radius:30px;padding:9px 14px}button.active,#download{background:var(--lime);color:#15200f;font-weight:650}section{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(375px,100%),1fr));gap:8px}.row{padding:11px 9px;border-radius:14px;background:#1a1e22;min-width:0}.row button{background:transparent;border:0;padding:7px;font-size:21px;color:#a6adb5}.row button.on{color:var(--lime)}.grow{flex:1;min-width:0}.channel{font-size:15px;overflow-wrap:anywhere;font-weight:600}.num{width:42px;text-align:center;padding:11px 0;border-radius:10px;font-size:13px;font-weight:650;background:#282f34;color:#defbb5}footer{position:fixed;bottom:0;background:#14181bf7;left:0;right:0;padding:14px max(calc((100vw - 930px)/2),16px) max(env(safe-area-inset-bottom),14px);border-top:1px solid #363c42}footer button{font-size:14px}details{margin:18px 0;color:#b9c3ca}summary{cursor:pointer}summary:hover,button:hover{color:#abdd6a}#download{padding:13px 15px}#msg{font-size:13px}#status{font-size:12px}#reset{font-size:13px} @media(max-width:550px){.line{gap:7px} main{padding-inline:13px}.row{gap:8px}header{padding:17px 0}#status{max-width:60%;text-align:right}input,select{font-size:16px}footer{gap:7px}#download{padding:12px 9px}}
+</style>
+<main><header><b>Nova<em>TV</em></b><small id="status"></small></header>
+<h1>Ma sélection</h1><p id="subtitle"></p>
+<div class="line"><input type="search" id="search" placeholder="Rechercher un titre" aria-label="Recherche"><select id="group" aria-label="Thème"><option value="">Tous les thèmes</option></select></div>
+<nav id="tabs"></nav>
+<div class="line"><small id="total" class="grow"></small><button id="reset">Réinitialiser</button></div>
+<details><summary>Importer sur la télé</summary><p>Une étoile place la chaîne en tête. La coche l’inclut dans le fichier. L’export reprend toutes les coches, même hors de la recherche. Les changements restent sur cet appareil jusqu’à un export ou un envoi au Mac. Pour les appliquer, transfère le fichier sur Android TV et choisis « Ajouter une playlist » puis M3U et sélectionne le fichier. Pour la VOD, certains lecteurs affichent les titres comme des chaînes. La résolution indiquée est celle annoncée par la source. La disponibilité dépend de ta connexion.</p><button id="config">Exporter les réglages du direct</button></details>
+<button id="publish" hidden style="width:100%;margin-bottom:14px;background:#caf886;color:#101316">Appliquer à ma télé</button><section id="rows"></section></main>
+<footer><div class="grow" id="msg" aria-live="polite"></div><button id="bulk">Tout retirer</button><button id="download">Exporter M3U</button></footer>
+<script>
+const data=/*CATALOG*/null, $=id=>document.getElementById(id),items=[...data.live,...data.vod],uid=r=>r.key||r.url, norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+let saved={};try{saved=JSON.parse(localStorage.novatv||'{}')}catch{}
+let fav=new Set(saved.fav||[]),off=new Set(saved.off||[]),mode='Direct',visible=[];
+$('status').textContent='Sélection du '+new Date(data.date).toLocaleDateString('fr-FR');
+$('subtitle').textContent=data.live.length+' chaînes · '+data.vod.length+' vidéos à la demande';
+function btn(label,action,title,on=false){let b=document.createElement('button');b.textContent=label;b.onclick=action;b.title=title;b.setAttribute('aria-label',title);b.className=on?'on':'';return b}
+function toggle(set,k){set.has(k)?set.delete(k):set.add(k);render()}
+function render(){
+try{localStorage.novatv=JSON.stringify({fav:[...fav],off:[...off]})}catch{}
+let match=r=>mode==='Direct'?r.num:mode==='VOD'?!r.num:mode==='Favoris'?fav.has(uid(r)):off.has(uid(r));
+let part=items.filter(match),g=$('group'),old=g.value;g.replaceChildren(new Option('Tous les thèmes',''));for(let t of new Set(part.map(r=>r.group)))g.add(new Option(t,t));g.value=old;if(g.selectedIndex<0)g.selectedIndex=0;
+$('tabs').replaceChildren(...['Direct','VOD','Favoris','Retirés'].map(t=>{let b=btn(t,()=>{mode=t;g.value='';$('search').value='';render()},t);if(mode===t)b.className='active';return b}));
+visible=part.filter(r=>(!g.value||g.value===r.group)&&norm(r.name).includes(norm($('search').value)));
+$('total').textContent=visible.length+' résultat(s)';$('msg').textContent=items.filter(r=>!off.has(uid(r))).length+' inclus';
+$('bulk').disabled=!visible.length;$('bulk').textContent=visible.every(r=>off.has(uid(r)))?'Tout inclure':'Tout retirer';$('download').disabled=items.every(r=>off.has(uid(r)));
+$('rows').replaceChildren(...visible.map(r=>{let a=document.createElement('div'),id=uid(r);a.className='row';a.innerHTML='<div class="num"></div><div class="grow"><div class="channel"></div><small></small></div>';a.querySelector('.num').textContent=r.num||'▶';a.querySelector('.channel').textContent=r.name;a.querySelector('small').textContent=r.group+(r.res?' · '+r.res+'p':'')+(r.epg?' · Guide':'');a.append(btn(fav.has(id)?'★':'☆',()=>{off.delete(id);toggle(fav,id)},'Favori '+r.name,fav.has(id)),btn(off.has(id)?'＋':'✓',()=>toggle(off,id),'Inclure ou retirer '+r.name,!off.has(id)));return a}))
+}
+$('search').oninput=$('group').onchange=render;
+$('bulk').onclick=()=>{let add=visible.every(r=>off.has(uid(r)));for(let r of visible)add?off.delete(uid(r)):off.add(uid(r));render()};
+$('reset').onclick=()=>{if(confirm('Rétablir toutes les chaînes et effacer les favoris ?')){fav.clear();off.clear();mode='Direct';$('search').value=$('group').value='';render()}};
+function save(name,body){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type:'application/octet-stream'}));a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
+$('download').onclick=()=>{let out=['#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz"'];for(let r of items.filter(r=>!off.has(uid(r))).sort((a,b)=>fav.has(uid(b))-fav.has(uid(a))))out.push('#EXTINF:-1 '+(r.num?'tvg-chno="'+r.num+'" ':'')+'tvg-id="'+(r.epg||'')+'" tvg-logo="'+r.logo+'" group-title="'+(fav.has(uid(r))?'Favoris':r.group)+'",'+r.name,r.url);save('Ma-NovaTV.m3u',out.join('\n')+'\n')};
+$('config').onclick=()=>save('selection.json',JSON.stringify({favoris:[...fav].filter(k=>!k.startsWith('https:')),masquer:[...off].filter(k=>!k.startsWith('https:')),groupes_masques:[]},null,2));render();
+const token=location.hash.slice(1);
+if(location.protocol==='http:'&&token.length===22){
+ const publish=$('publish');publish.hidden=false;
+ publish.onclick=async()=>{try{if($('download').disabled)throw Error();let res=await fetch('/selection',{method:'POST',headers:{'X-Token':token},body:JSON.stringify({fav:[...fav],off:[...off]})});if(!res.ok)throw Error();alert('Enregistré. Actualise la playlist ma-tv.m3u dans TiviMate.')}catch{alert('Échec. Vérifie le lien iPhone du Mac et la sélection.')}};
+}
+</script></html>

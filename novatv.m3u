@@ -1,0 +1,419 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz"
+#EXTINF:-1 tvg-chno="1" tvg-id="TF1.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TF1_color.png?h=100" group-title="TNT",TF1
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/Xt6VJaZdlz6LU9k-highest.m3u8
+#EXTINF:-1 tvg-chno="2" tvg-id="France.2.fr" tvg-logo="https://i.imgur.com/EbEL7U8.png" group-title="TNT",France 2
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/backup/res/france2-highest.m3u8
+#EXTINF:-1 tvg-chno="3" tvg-id="France.3.fr" tvg-logo="https://i.imgur.com/PWbIICf.png" group-title="TNT",France 3
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/backup/res/france3-highest.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-id="France.4.fr" tvg-logo="https://i.imgur.com/9GibmAI.png" group-title="TNT",France 4
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/france-4-highest.m3u8
+#EXTINF:-1 tvg-chno="5" tvg-id="France.5.fr" tvg-logo="https://i.imgur.com/h0TcqHE.png" group-title="TNT",France 5
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/backup/res/france5-highest.m3u8
+#EXTINF:-1 tvg-chno="6" tvg-id="M6.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/M6100x100.png?h=100" group-title="TNT",M6
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-id="Arte.fr" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_arte-5637da-a7b07d-0@3x.png" group-title="TNT",Arte
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/FmEzdyNTHvmVuWH9-highest.m3u8
+#EXTINF:-1 tvg-chno="8" tvg-id="LCP-AN-PS.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/LCP100x100.png?h=100" group-title="TNT",LCP
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/lcp-public-senat-highest.m3u8
+#EXTINF:-1 tvg-chno="9" tvg-id="W9.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/W9_color.png?h=100" group-title="TNT",W9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="10" tvg-id="TMC.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TMC_color.png?h=100" group-title="TNT",TMC
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/uhh65lQlaCk8XTQn-highest.m3u8
+#EXTINF:-1 tvg-chno="11" tvg-id="TFX.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TFX_color.png?h=100" group-title="TNT",TFX
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/o9SvuMUMMDyuu7Y-highest.m3u8
+#EXTINF:-1 tvg-chno="12" tvg-id="Gulli.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/GULLI100x100.png?h=100" group-title="TNT",Gulli
+https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8
+#EXTINF:-1 tvg-chno="13" tvg-id="BFM.TV.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/BFM_TV_color.png?h=100" group-title="TNT",BFM TV
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-chno="14" tvg-id="CNews.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/CNews_color.png?h=100" group-title="TNT",CNews
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/res/cnews-clair-hd-highest.m3u8
+#EXTINF:-1 tvg-chno="15" tvg-id="LCI.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/LCI_color.png?h=100" group-title="TNT",LCI
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/KkMbzijgcI25BSxD-highest.m3u8
+#EXTINF:-1 tvg-chno="16" tvg-id="France.info.fr" tvg-logo="https://i.imgur.com/hwaz7xG.png" group-title="TNT",France Info
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/franceinfo-highest.m3u8
+#EXTINF:-1 tvg-chno="17" tvg-id="CStar.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/CStar_color.png?h=100" group-title="TNT",CStar
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/res/cstar-dm-highest.m3u8
+#EXTINF:-1 tvg-chno="18" tvg-id="T18.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/T18100x100.png?h=100" group-title="TNT",T18
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/res/t18-dm-highest.m3u8
+#EXTINF:-1 tvg-chno="19" tvg-id="NOVO19.fr" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-2-e9fde7-2f16e5-0@3x.png" group-title="TNT",NOVO19
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/UsDrhIE6ctPP3-highest.m3u8
+#EXTINF:-1 tvg-chno="20" tvg-id="TF1.Séries-Films.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TF1_Series_Films_color.png?h=100" group-title="TNT",TF1 Séries Films
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="21" tvg-id="L'Equipe.fr" tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="TNT",L'Équipe
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+#EXTINF:-1 tvg-chno="22" tvg-id="6ter.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/6ter_color.png?h=100" group-title="TNT",6ter
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="23" tvg-id="RMC.STORY.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" group-title="TNT",RMC Story
+https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
+#EXTINF:-1 tvg-chno="24" tvg-id="RMC.Découverte.fr" tvg-logo="https://fr.themedialeader.com/wp-content/uploads/2026/01/RMCD-LOGO-BLANC-1LIGNE-COLOR-BG-2025-RVB.png" group-title="TNT",RMC Découverte
+https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
+#EXTINF:-1 tvg-chno="25" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="TNT",RMC Life
+https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
+#EXTINF:-1 tvg-chno="101" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/NEUFBFMMARSEILLEPROV100x100.png?h=100" group-title="Régions",BFM Marseille Provence
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_MARSEILLEPROV/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-chno="102" tvg-id="BFM.NICE.COTE.D'AZUR.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/NEUFBFMNICECOTEDAZUR100x100.png?h=100" group-title="Régions",BFM Nice Côte d’Azur
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_NICECOTEDAZUR/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-chno="103" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/NEUFBFMTOULONVAR100x100.png?h=100" group-title="Régions",BFM Toulon Var
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TOULONVAR/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-chno="104" tvg-id="France.3.-.Côte.d'Azur.fr" tvg-logo="https://i.imgur.com/SdwDJct.png" group-title="Régions",France 3 Côte d’Azur
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/france-3-cote-d-azur-highest.m3u8
+#EXTINF:-1 tvg-chno="105" tvg-logo="https://i.imgur.com/SdwDJct.png" group-title="Régions",France 3 Provence Alpes
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/france-3-provence-alpes-highest.m3u8
+#EXTINF:-1 tvg-chno="201" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/Canal_color.png?h=100" group-title="Généralistes",Canal+ en clair
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/res/canalplusclair-hd-highest.m3u8
+#EXTINF:-1 tvg-chno="202" tvg-id="TV5.Monde.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TV5_Monde_color.png?h=100" group-title="Généralistes",TV5MONDE FBS
+https://ott.tv5monde.com/Content/HLS/Live/channel(fbs)/variant.m3u8
+#EXTINF:-1 tvg-chno="301" tvg-logo="https://images.pluto.tv/channels/6618e3037bcd8600089b62a8/colorLogoPNG.png" group-title="Cinéma",Allociné
+https://jmp2.uk/plu-6618e3037bcd8600089b62a8.m3u8
+#EXTINF:-1 tvg-chno="302" tvg-logo="https://images.pluto.tv/channels/5f8ed0f17564a300082b676a/colorLogoPNG_1775048900088.png" group-title="Cinéma",Ciné by Pluto TV
+https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8
+#EXTINF:-1 tvg-chno="303" tvg-logo="https://images.pluto.tv/channels/62f3e2d000418d00070f7dbc/colorLogoPNG_1751272759694.png" group-title="Cinéma",Ciné d'Asie by Pluto TV
+https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8
+#EXTINF:-1 tvg-chno="304" tvg-logo="https://images.pluto.tv/channels/66e1978babec540008ce41ac/colorLogoPNG_1751272165674.png" group-title="Cinéma",Ciné Horreur by Pluto TV
+https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8
+#EXTINF:-1 tvg-chno="305" tvg-logo="https://images.pluto.tv/channels/5f8ed168f72fcd0007e56269/colorLogoPNG_1751272859383.png" group-title="Cinéma",Ciné Rétro by Pluto TV
+https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8
+#EXTINF:-1 tvg-chno="306" tvg-logo="https://images.pluto.tv/channels/60812fc8539963000707d1e1/colorLogoPNG_1775048649580.png" group-title="Cinéma",Ciné Romance by Pluto TV
+https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8
+#EXTINF:-1 tvg-chno="307" tvg-logo="https://images.pluto.tv/channels/60c34592c911890007f29a73/colorLogoPNG.png" group-title="Cinéma",Ciné Sci-Fi by Pluto TV
+https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8
+#EXTINF:-1 tvg-chno="308" tvg-logo="https://images.pluto.tv/channels/60c3472a51a2050008dad272/colorLogoPNG_1751272093012.png" group-title="Cinéma",Ciné Thrillers by Pluto TV
+https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8
+#EXTINF:-1 tvg-chno="309" tvg-logo="https://images.pluto.tv/channels/65cca3e2ec452d0008af3a65/colorLogoPNG_1751272826143.png" group-title="Cinéma",Ciné Western by Pluto TV
+https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8
+#EXTINF:-1 tvg-chno="310" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-f4e1d8-8f250e-0@3x.png" group-title="Cinéma",Les Téléfilms De Noël
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MjEsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDIxLCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtY2hyaXN0bWFzLW1vdmllLTc5NDE4NjM4LzAvYWRiYWNrL2RlMmEwOTNmLTExYzktNDI0NS1hNGYwLTFlYzQxMDE0ODBlNy9XbGRSTlZwWFNYaE5lbGw1V1ZkTk1FOUVhRzFPZW14b1RWUkJlRTFxVlRGYWFrbDNUMFJvYTFreVZtMVphbVJzVGxSak5WbHFSbXBOYlZKclRqSlJlazFVYTNsUFZFRjVUMFJzYUU1RVdYZFplbFUxVFZFNldrZFdlbUV6VW5aalFUcGtNbXgxV2tjNU0yTjNPanBrTWxacC9obHMtc2QubTN1OCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6ImRlMmEwOTNmLTExYzktNDI0NS1hNGYwLTFlYzQxMDE0ODBlNyJ9.9izcW6Q39iZOvaowSV0Uz6B-id2iHJQoq7dN16Qolb8/v1/v2l/prd-v2l-christmas-movie-79418638/0/adback/de2a093f-11c9-4245-a4f0-1ec4101480e7/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="311" tvg-logo="https://i.imgur.com/RO4AM4b.png" group-title="Cinéma",Sony One Favoris
+https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-chno="312" tvg-logo="https://i.imgur.com/pXsZEsR.png" group-title="Cinéma",Sony One Hits Action
+https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-chno="313" tvg-logo="https://i.imgur.com/8sHuxxS.png" group-title="Cinéma",Sony One Hits Comedie
+https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-chno="314" tvg-logo="https://images.pluto.tv/channels/65251c3a9c7aeb00083741c9/colorLogoPNG.png" group-title="Cinéma",Téléfilms de Noël by Pluto TV
+https://jmp2.uk/plu-65251c3a9c7aeb00083741c9.m3u8
+#EXTINF:-1 tvg-chno="315" tvg-logo="https://i.imgur.com/YnUZd3W.png" group-title="Cinéma",Zylo Ciné Nanar
+https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="316" tvg-logo="https://i.imgur.com/tteOFkL.png" group-title="Cinéma",Zylo Ciné Western
+https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8
+#EXTINF:-1 tvg-chno="317" tvg-logo="https://i.imgur.com/MP34aaj.png" group-title="Cinéma",Zylo Emotion' L
+https://rakutenaa-zylo-emotional-rakuten-r1zkm.amagi.tv/playlist/rakutenAA-zylo-emotional-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-chno="318" tvg-logo="https://i.imgur.com/tGmKbil.png" group-title="Cinéma",Zylo ScreamIN
+https://rakutenaa-zylo-screamin-rakuten-p11ej.amagi.tv/playlist/rakutenAA-zylo-screamin-rakuten/playlist.m3u8
+#EXTINF:-1 tvg-chno="401" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-alice-nevers-0451f1-686ee2-0@3x.png" group-title="Séries",Alice Nevers
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ3OTYsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwMzk2LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtYWxpY2UtbmV2ZXJzLTc4NDI0MjcxLzAvYWRiYWNrLzMwYzRjYmJlLTg1YjEtNGYwNC1iNjNmLWMzMGFlMjU4OTQ0My9XbGRSTlZwWFNYaE5lbGw1V1ZkTk1FOUVhRzFPZW14b1RWUkJlRTFxVlRGYWFrbDNUMFJvYTFreVZtMVphbVJzVGxSak5WbHFSbXBOYlZKclRqSlJlazFVYTNsUFZFRjVUMFJzYUU1RVdYZFplbFUxVFZFNldrZFdlbUV6VW5aalFUcGtNbXgxV2tjNU0yTjNPanBrTWxacC9obHMtc2QubTN1OCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IjMwYzRjYmJlLTg1YjEtNGYwNC1iNjNmLWMzMGFlMjU4OTQ0MyJ9.DMO5GxaieyKxdjo10O8_MrsJ84bFZxq7lf5b0hlsdwQ/v1/v2l/prd-v2l-alice-nevers-78424271/0/adback/30c4cbbe-85b1-4f04-b63f-c30ae2589443/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="402" tvg-logo="https://images.pluto.tv/channels/60d35a74c63c3c0008df6a90/colorLogoPNG_1771579997925.png" group-title="Séries",BBC Series
+https://jmp2.uk/plu-60d35a74c63c3c0008df6a90.m3u8
+#EXTINF:-1 tvg-chno="403" tvg-logo="https://images.pluto.tv/channels/66f55a9a747bfa0008521859/colorLogoPNG.png" group-title="Séries",Blue Bloods
+https://jmp2.uk/plu-66f55a9a747bfa0008521859.m3u8
+#EXTINF:-1 tvg-chno="404" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-camping-paradis-e83290-e0910b-0@3x.png" group-title="Séries",Camping Paradis
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ3ODksImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwMzg5LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtY2FtcGluZy1wYXJhZGlzLTQyOTA4NTE1LzAvYWRiYWNrL2UwNjJlZjYyLWYxOWYtNDI3Zi04OTY5LTlkYTE5N2ZjMzIzMi9XbGRSTlZwWFNYaE5lbGw1V1ZkTk1FOUVhRzFPZW14b1RWUkJlRTFxVlRGYWFrbDNUMFJvYTFreVZtMVphbVJzVGxSak5WbHFSbXBOYlZKclRqSlJlazFVYTNsUFZFRjVUMFJzYUU1RVdYZFplbFUxVFZFNldrZFdlbUV6VW5aalFUcGtNbXgxV2tjNU0yTjNPanBrTWxacC9obHMtc2QubTN1OCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6ImUwNjJlZjYyLWYxOWYtNDI3Zi04OTY5LTlkYTE5N2ZjMzIzMiJ9.1MReNUpBT1pNZI_z-PV_vRUqlF0KKTfKwlJt0YkWJQ0/v1/v2l/prd-v2l-camping-paradis-42908515/0/adback/e062ef62-f19f-427f-8969-9da197fc3232/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="405" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-371b4d-4d7da3-0@3x.png" group-title="Séries",Chante !
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MzEsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDMxLCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtY2hhbnRlLTY5MDYxMDE5LzAvYWRiYWNrLzdkYjQ0NTE4LTFlOWQtNGVmNy05ODJmLWQ1ZDMxY2UwNWU4Yy9XbGRSTlZwWFNYaE5lbGw1V1ZkTk1FOUVhRzFPZW14b1RWUkJlRTFxVlRGYWFrbDNUMFJvYTFreVZtMVphbVJzVGxSak5WbHFSbXBOYlZKclRqSlJlazFVYTNsUFZFRjVUMFJzYUU1RVdYZFplbFUxVFZFNldrZFdlbUV6VW5aalFUcGtNbXgxV2tjNU0yTjNPanBrTWxacC9obHMtc2QubTN1OCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IjdkYjQ0NTE4LTFlOWQtNGVmNy05ODJmLWQ1ZDMxY2UwNWU4YyJ9.UbvBvMhy9tHV5yZe6K_uRcSzQ78eGjkPaIvBcT31oM4/v1/v2l/prd-v2l-chante-69061019/0/adback/7db44518-1e9d-4ef7-982f-d5d31ce05e8c/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="406" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-c2c7de-ef601b-0@3x.png" group-title="Séries",Comédie Fiction
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MDgsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDA4LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtY29tZWRpZS1maWN0aW9uLTI1MjQ3NzAxLzAvYWRiYWNrLzlhOTU4NWNmLWY5YjItNDQxYS1iZmFkLTcyODI3ZGRkYTMxNC9XbGRSTlZwWFNYaE5lbGw1V1ZkTk1FOUVhRzFPZW14b1RWUkJlRTFxVlRGYWFrbDNUMFJvYTFreVZtMVphbVJzVGxSak5WbHFSbXBOYlZKclRqSlJlazFVYTNsUFZFRjVUMFJzYUU1RVdYZFplbFUxVFZFNldrZFdlbUV6VW5aalFUcGtNbXgxV2tjNU0yTjNPanBrTWxacC9obHMtc2QubTN1OCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IjlhOTU4NWNmLWY5YjItNDQxYS1iZmFkLTcyODI3ZGRkYTMxNCJ9.Cy0GxDkelVsVP_F-8-LLd4s01tThKt1CFtqkPk_BU3k/v1/v2l/prd-v2l-comedie-fiction-25247701/0/adback/9a9585cf-f9b2-441a-bfad-72827ddda314/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="407" tvg-logo="https://images.pluto.tv/channels/69aadc5551df9542f2521e1a/colorLogoPNG_1775658935857.png" group-title="Séries",Dawson
+https://jmp2.uk/plu-69aadc5551df9542f2521e1a.m3u8
+#EXTINF:-1 tvg-chno="408" tvg-logo="https://images.pluto.tv/channels/611e71322f5f180007001dde/colorLogoPNG.png" group-title="Séries",Degrassi
+https://jmp2.uk/plu-611e71322f5f180007001dde.m3u8
+#EXTINF:-1 tvg-chno="409" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_dna-3ab0c5-97c3f1-0@3x.png" group-title="Séries",Demain Nous Appartient
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ3OTEsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwMzkxLCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtZGVtYWluLW5vdXMtYXBwYXJ0aWVudC0zODI5NjE0NS8wL2FkYmFjay81ZGJmYjY2Zi1hYjVjLTRjYTktYmMyMi0xNDg3NjYxMTFmYTAvV2xkUk5WcFhTWGhOZWxsNVdWZE5NRTlFYUcxT2VteG9UVlJCZUUxcVZURmFha2wzVDBSb2Exa3lWbTFaYW1Sc1RsUmpOVmxxUm1wTmJWSnJUakpSZWsxVWEzbFBWRUY1VDBSc2FFNUVXWGRaZWxVMVRWRTZXa2RXZW1FelVuWmpRVHBrTW14MVdrYzVNMk4zT2pwa01sWnAvaGxzLXNkLm0zdTgiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiI1ZGJmYjY2Zi1hYjVjLTRjYTktYmMyMi0xNDg3NjYxMTFmYTAifQ.hWxhK1fCGFulSjCXfZp9eUn43icfh0it3fBl_bltro4/v1/v2l/prd-v2l-demain-nous-appartient-38296145/0/adback/5dbfb66f-ab5c-4ca9-bc22-148766111fa0/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="410" tvg-logo="https://images.pluto.tv/channels/6671b26836a2f90008d9333c/colorLogoPNG.png" group-title="Séries",Diane femme flic
+https://jmp2.uk/plu-6671b26836a2f90008d9333c.m3u8
+#EXTINF:-1 tvg-chno="411" tvg-logo="https://images.pluto.tv/channels/66d71ff86b63480008cf15c5/colorLogoPNG.png" group-title="Séries",Flashpoint
+https://jmp2.uk/plu-66d71ff86b63480008cf15c5.m3u8
+#EXTINF:-1 tvg-chno="412" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-foudre-0decfb-740fbd-0@3x.png" group-title="Séries",Foudre
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MTQsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDE0LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtZm91ZHJlLTI3MTMxODYxLzAvYWRiYWNrL2QwNjA0NTAyLWFkNTUtNDRlYS1iNzRlLTBiZDViODEwNDc2MS9XbGRSTlZwWFNYaE5lbGw1V1ZkTk1FOUVhRzFPZW14b1RWUkJlRTFxVlRGYWFrbDNUMFJvYTFreVZtMVphbVJzVGxSak5WbHFSbXBOYlZKclRqSlJlazFVYTNsUFZFRjVUMFJzYUU1RVdYZFplbFUxVFZFNldrZFdlbUV6VW5aalFUcGtNbXgxV2tjNU0yTjNPanBrTWxacC9obHMtc2QubTN1OCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6ImQwNjA0NTAyLWFkNTUtNDRlYS1iNzRlLTBiZDViODEwNDc2MSJ9.3SoPD-e-3mDwrmNQCo9HBfrDVTqIfUYRoOfWQYEJVeA/v1/v2l/prd-v2l-foudre-27131861/0/adback/d0604502-ad55-44ea-b74e-0bd5b8104761/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="413" tvg-logo="https://i.imgur.com/ESz1gbr.png" group-title="Séries",France TV Séries
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/serie-highest.m3u8
+#EXTINF:-1 tvg-chno="414" tvg-logo="https://images.pluto.tv/channels/60afb203ec391c00070ea1bf/colorLogoPNG.png" group-title="Séries",Génération Sitcoms
+https://jmp2.uk/plu-60afb203ec391c00070ea1bf.m3u8
+#EXTINF:-1 tvg-chno="415" tvg-logo="https://images.pluto.tv/channels/604f8de01b479400078fb1e7/colorLogoPNG.png" group-title="Séries",Hélène et les garçons
+https://jmp2.uk/plu-604f8de01b479400078fb1e7.m3u8
+#EXTINF:-1 tvg-chno="416" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_itc-c597ea-344cde-0@3x.png" group-title="Séries",Ici Tout Commence
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MTIsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDEyLCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtaWNpLXRvdXQtY29tbWVuY2UtNTM2NzE5MTUvMC9hZGJhY2svZDI2MjkwZTItNWNkOS00ZDM5LWFmM2ItMzVhZDhjMTExM2ZlL1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiZDI2MjkwZTItNWNkOS00ZDM5LWFmM2ItMzVhZDhjMTExM2ZlIn0.TIn-ZcrBLl_2zdi0ZC5TI3rKkKLeOGBRqSHpZa-ihqk/v1/v2l/prd-v2l-ici-tout-commence-53671915/0/adback/d26290e2-5cd9-4d39-af3b-35ad8c1113fe/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="417" tvg-logo="https://images.pluto.tv/channels/65ccd26060eb870008db95fc/colorLogoPNG.png" group-title="Séries",Jag
+https://jmp2.uk/plu-65ccd26060eb870008db95fc.m3u8
+#EXTINF:-1 tvg-chno="418" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-0459fa-580b38-0@3x.png" group-title="Séries",Le Destin De Lisa TV
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MDQsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDA0LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtbGUtZGVzdGluLWRlLWxpc2EtOTA3MTQyMTUvMC9hZGJhY2svNTgxOWMwOTItN2I0MC00MGFhLTg2YzctOGU0ODI4YzJmZjM3L1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiNTgxOWMwOTItN2I0MC00MGFhLTg2YzctOGU0ODI4YzJmZjM3In0.1xWjuTEC_vjXiSWApuvR8pSA5G760GgtYMqy0eLBsUA/v1/v2l/prd-v2l-le-destin-de-lisa-90714215/0/adback/5819c092-7b40-40aa-86c7-8e4828c2ff37/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="419" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_lbr-0a833f-37c3e7-0@3x.png" group-title="Séries",Les Bracelets Rouges
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ3ODEsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwMzgxLCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtbGVzLWJyYWNlbGV0cy1yb3VnZXMtMTgwNjI5MTUvMC9hZGJhY2svOTVlM2JjNTQtMDRiZS00YjliLWE1M2MtZmE0ZDllZjFiZGUwL1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiOTVlM2JjNTQtMDRiZS00YjliLWE1M2MtZmE0ZDllZjFiZGUwIn0.4LKyrzGZQ_xDvJu8uSzHCqf698uxwYHcsrswkzEO4JE/v1/v2l/prd-v2l-les-bracelets-rouges-18062915/0/adback/95e3bc54-04be-4b9b-a53c-fa4d9ef1bde0/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="420" tvg-logo="https://images.pluto.tv/channels/60549d97cd7b090007c73314/colorLogoPNG.png" group-title="Séries",Les filles d'à côté
+https://jmp2.uk/plu-60549d97cd7b090007c73314.m3u8
+#EXTINF:-1 tvg-chno="421" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-les-mysteres-de-lamour-e63842-990843-0@3x.png" group-title="Séries",Les Mystères De L'Amour
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MTYsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDE2LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtbGVzLW15c3RlcmVzLWRlLWxhbW91ci05OTYzOTU5OS8wL2FkYmFjay8yYTk0NTg3Ny05NDJlLTRkMjEtYmNhOS1lOTM1YzE5NWFjNTUvV2xkUk5WcFhTWGhOZWxsNVdWZE5NRTlFYUcxT2VteG9UVlJCZUUxcVZURmFha2wzVDBSb2Exa3lWbTFaYW1Sc1RsUmpOVmxxUm1wTmJWSnJUakpSZWsxVWEzbFBWRUY1VDBSc2FFNUVXWGRaZWxVMVRWRTZXa2RXZW1FelVuWmpRVHBrTW14MVdrYzVNMk4zT2pwa01sWnAvaGxzLXNkLm0zdTgiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIyYTk0NTg3Ny05NDJlLTRkMjEtYmNhOS1lOTM1YzE5NWFjNTUifQ.MAgB7DqC6rMPoiWn7ufZJNpsgX6_26LGjpcJPhQ1q7w/v1/v2l/prd-v2l-les-mysteres-de-lamour-99639599/0/adback/2a945877-942e-4d21-bca9-e935c195ac55/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="422" tvg-logo="https://images.pluto.tv/channels/6245ccd0c6cdb800074632e4/colorLogoPNG.png" group-title="Séries",MacGyver
+https://jmp2.uk/plu-6245ccd0c6cdb800074632e4.m3u8
+#EXTINF:-1 tvg-chno="423" tvg-logo="https://images.pluto.tv/channels/6671b21ffc3a46000857fe75/colorLogoPNG.png" group-title="Séries",Mission Impossible
+https://jmp2.uk/plu-6671b21ffc3a46000857fe75.m3u8
+#EXTINF:-1 tvg-chno="424" tvg-logo="https://images.pluto.tv/channels/692ec6d82329c10c5166f436/colorLogoPNG_1771598181775.png" group-title="Séries",Nina
+https://jmp2.uk/plu-692ec6d82329c10c5166f436.m3u8
+#EXTINF:-1 tvg-chno="425" tvg-logo="https://images.pluto.tv/channels/691b3505e70325a3b15b12f0/colorLogoPNG_1771923830629.png" group-title="Séries",Nos années pensions
+https://jmp2.uk/plu-691b3505e70325a3b15b12f0.m3u8
+#EXTINF:-1 tvg-chno="426" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-0d4110-5ff137-0@3x.png" group-title="Séries",Pas De Secret Entre Nous
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ3OTgsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwMzk4LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtcGFzLWRlLWNhLWVudHJlLW5vdXMtMzMxMDA5MzYvMC9hZGJhY2svMjdkMGM0MTItNmVjMC00ZGE2LTkwOTctZmU3Yzc3MDYzN2MwL1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiMjdkMGM0MTItNmVjMC00ZGE2LTkwOTctZmU3Yzc3MDYzN2MwIn0.m0kK9M2FEVDJ5NoN3u4HGdrtX2WxGEoKBMDb8BNVUh4/v1/v2l/prd-v2l-pas-de-ca-entre-nous-33100936/0/adback/27d0c412-6ec0-4da6-9097-fe7c770637c0/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="427" tvg-logo="https://images.pluto.tv/channels/692ec71425eaa17b6daf2a11/colorLogoPNG_1778222500950.png" group-title="Séries",Pj
+https://jmp2.uk/plu-692ec71425eaa17b6daf2a11.m3u8
+#EXTINF:-1 tvg-chno="428" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_pblv-36105b-38b1a9-0@3x.png" group-title="Séries",Plus Belle La Vie
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ3OTQsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwMzk0LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtcGx1cy1iZWxsZS1sYS12aWUtODYyNDIwMDUvMC9hZGJhY2svNjJkNGZlYjQtOWYxZi00ZWI1LWJjMWUtMzJhY2EyMjU4YmRhL1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiNjJkNGZlYjQtOWYxZi00ZWI1LWJjMWUtMzJhY2EyMjU4YmRhIn0.mctA3GVqJ2ht3GFl-AFPg_ottoIqSyuq8EiqgDQ2r04/v1/v2l/prd-v2l-plus-belle-la-vie-86242005/0/adback/62d4feb4-9f1f-4eb5-bc1e-32aca2258bda/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="429" tvg-logo="https://images.pluto.tv/channels/662a6309307fa30008196b4e/colorLogoPNG.png" group-title="Séries",Plus Belle la Vie 2
+https://jmp2.uk/plu-662a6309307fa30008196b4e.m3u8
+#EXTINF:-1 tvg-chno="430" tvg-logo="https://images.pluto.tv/channels/66b4990746762a00084c2f78/colorLogoPNG.png" group-title="Séries",Pluto TV 90's Classics
+https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8
+#EXTINF:-1 tvg-chno="431" tvg-logo="https://images.pluto.tv/channels/5f8ed4dbf6bb0800071ffbcb/colorLogoPNG.png" group-title="Séries",Pluto TV Polar
+https://jmp2.uk/plu-5f8ed4dbf6bb0800071ffbcb.m3u8
+#EXTINF:-1 tvg-chno="432" tvg-logo="https://images.pluto.tv/channels/5f8ed2d1c34c2300073bf02c/colorLogoPNG_1775048963457.png" group-title="Séries",Series by Pluto TV
+https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8
+#EXTINF:-1 tvg-chno="433" tvg-logo="https://i.imgur.com/uJC8rXr.png" group-title="Séries",Sony One Blacklist
+https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-chno="434" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-960c76-d09a88-0@3x.png" group-title="Séries",Sous Le Soleil
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MDIsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDAyLCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12Mmwtc291cy1sZS1zb2xlaWwtMTg2OTM3ODQvMC9hZGJhY2svNDFkMWExNDMtNmFmMC00ZTliLWFmMmItOTZiZTc3MDNjNjE1L1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiNDFkMWExNDMtNmFmMC00ZTliLWFmMmItOTZiZTc3MDNjNjE1In0.RowRS9muUpziamYCgyqmt3-eZ-MuvpKlflYjm8d_4yY/v1/v2l/prd-v2l-sous-le-soleil-18693784/0/adback/41d1a143-6af0-4e9b-af2b-96be7703c615/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="435" tvg-logo="https://images.pluto.tv/channels/67b4b4a21a5ca760802d25fd/colorLogoPNG_1747394750060.png" group-title="Séries",Tout le monde déteste Chris
+https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8
+#EXTINF:-1 tvg-chno="436" tvg-logo="https://images.pluto.tv/channels/62f3ece7b09fd6000783bfb9/colorLogoPNG.png" group-title="Séries",Un gars une fille
+https://jmp2.uk/plu-62f3ece7b09fd6000783bfb9.m3u8
+#EXTINF:-1 tvg-chno="437" tvg-logo="https://images.pluto.tv/channels/6683cd0f63a5f20008fb84a3/colorLogoPNG_1749650858325.png" group-title="Séries",Un Si Grand Soleil
+https://jmp2.uk/plu-6683cd0f63a5f20008fb84a3.m3u8
+#EXTINF:-1 tvg-chno="438" tvg-logo="https://images.pluto.tv/channels/6304f2e2eb10450007298023/colorLogoPNG.png" group-title="Séries",Un Village Français
+https://jmp2.uk/plu-6304f2e2eb10450007298023.m3u8
+#EXTINF:-1 tvg-chno="439" tvg-logo="https://images.pluto.tv/channels/66b227b446762a000846c208/colorLogoPNG.png" group-title="Séries",Z Nation
+https://jmp2.uk/plu-66b227b446762a000846c208.m3u8
+#EXTINF:-1 tvg-chno="440" tvg-logo="https://i.imgur.com/fEjNAps.png" group-title="Séries",Zylo Fréquence Novelas
+https://d20oth1416y9a1.cloudfront.net/playlist/amg00711-zylofast-frequencenovelas-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-chno="501" tvg-logo="https://i.imgur.com/IeiMuGI.png" group-title="Sport",France TV Sport
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/sport-highest.m3u8
+#EXTINF:-1 tvg-chno="502" tvg-logo="https://s2.dmcdn.net/u/5LK8J1hC2hTUyWX2W/60x60" group-title="Sport",Journal du Golf
+https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/res/journal-du-golf-dm-highest.m3u8
+#EXTINF:-1 tvg-chno="503" tvg-logo="https://images.pluto.tv/channels/671643fc5534bb00089187ad/colorLogoPNG_1732094996069.png" group-title="Sport",MODUS Super Series Darts
+https://jmp2.uk/plu-671643fc5534bb00089187ad.m3u8
+#EXTINF:-1 tvg-chno="504" tvg-logo="https://images.pluto.tv/channels/6a6a02bd93ac783fe20d1bf7/colorLogoPNG_1785333415249.png" group-title="Sport",NFL Channel
+https://jmp2.uk/plu-6a6a02bd93ac783fe20d1bf7.m3u8
+#EXTINF:-1 tvg-chno="505" tvg-logo="https://images.pluto.tv/channels/66fd35e44ca31f0008060b77/colorLogoPNG_1762954633607.png" group-title="Sport",Pluto TV Snooker 900
+https://jmp2.uk/plu-66fd35e44ca31f0008060b77.m3u8
+#EXTINF:-1 tvg-chno="506" tvg-logo="https://photos.tf1.fr/0/40/vignette-logo-chaine-2e0861-7dfdee-0@3x.png" group-title="Sport",Red Bull TV
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/WRwyXm4Czn644LIv-highest.m3u8
+#EXTINF:-1 tvg-chno="507" group-title="Sport",RMC After Foot TV
+https://dbpvpr6b8ztyx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-quvn99n2v4is0/AfterfootTV_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.consent=%7BTC_STRING%7D&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=FR1100002RF&ads.ssai_vendor=SSSLIVE&pb_type=pb-quvn99n2v4is0_cloudfront_mediatailor
+#EXTINF:-1 tvg-chno="508" tvg-id="Sport.en.France.fr" tvg-logo="https://s1.dmcdn.net/u/8Dz9c1exwxFnyVPBm/60x60" group-title="Sport",Sport en France
+https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/res/sport-en-france-dm-highest.m3u8
+#EXTINF:-1 tvg-chno="509" tvg-logo="https://s2.dmcdn.net/u/5LK8J1hC2hTUyWX2W/60x60" group-title="Sport",Tennis Channel
+https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/lequipe/res/tennis-channel-dm-highest.m3u8
+#EXTINF:-1 tvg-chno="510" tvg-logo="https://images.pluto.tv/channels/67921b78b83355184c667770/colorLogoPNG.png" group-title="Sport",Ufc
+https://jmp2.uk/plu-67921b78b83355184c667770.m3u8
+#EXTINF:-1 tvg-chno="601" tvg-id="RMC.Mecanic.fr" group-title="Auto & moto",RMC Mecanic
+https://d2ydct4aeo80pt.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-nujfsre7s7fnn/RMC_MECANIC_FR.m3u8?ads.ads_cdn=cf&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.cdn=cf&ads.consent=%7BTC_STRING%7D&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.privacy_values=%7BPRIVACY_VALUES%7D&ads.private1=%7BPRIVATE1%7D&ads.service_id=FR300003ZB&ads.ssai_vendor=SSSLIVE&pb_type=pb-nujfsre7s7fnn_cloudfront_mediatailor
+#EXTINF:-1 tvg-chno="602" tvg-logo="https://images.pluto.tv/channels/64c1093824ade50008bd117f/colorLogoPNG_1760622787145.png" group-title="Auto & moto",Top Gear
+https://jmp2.uk/plu-64c1093824ade50008bd117f.m3u8
+#EXTINF:-1 tvg-chno="701" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/BFMGrandsReportages100x100couleur.png?h=100" group-title="Découverte",BFM Grands Reportages
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_GRANDSREPORTAGES/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-chno="702" tvg-logo="https://images.pluto.tv/channels/63b579961bdba100071214cb/colorLogoPNG.png" group-title="Découverte",C'est pas sorcier
+https://jmp2.uk/plu-63b579961bdba100071214cb.m3u8
+#EXTINF:-1 tvg-chno="703" tvg-logo="https://i.imgur.com/KQmIjgs.png" group-title="Découverte",France TV Docs
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/documentaire-highest.m3u8
+#EXTINF:-1 tvg-chno="704" tvg-logo="https://images.pluto.tv/channels/63921a3d00c96100082a3cb4/colorLogoPNG.png" group-title="Découverte",Homicide
+https://jmp2.uk/plu-63921a3d00c96100082a3cb4.m3u8
+#EXTINF:-1 tvg-chno="705" tvg-logo="https://i.imgur.com/pPpiZiQ.png" group-title="Découverte",INA
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/ina-highest.m3u8
+#EXTINF:-1 tvg-chno="706" tvg-logo="https://images.pluto.tv/channels/639b54404cfdf7000729b3c1/colorLogoPNG.png" group-title="Découverte",INA 70
+https://jmp2.uk/plu-639b54404cfdf7000729b3c1.m3u8
+#EXTINF:-1 tvg-chno="707" tvg-logo="https://images.pluto.tv/channels/6683cd2fca74680008772545/colorLogoPNG_1747399523793.png" group-title="Découverte",Investigation by Pluto TV
+https://jmp2.uk/plu-6683cd2fca74680008772545.m3u8
+#EXTINF:-1 tvg-chno="708" tvg-logo="https://i.imgur.com/o9ivfi8.png" group-title="Découverte",La Chaîne Des Maternelles
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/la-chaine-des-maternelles-highest.m3u8
+#EXTINF:-1 tvg-chno="709" tvg-logo="https://images.pluto.tv/channels/686e74c777ed3360cb6908bf/colorLogoPNG_1763054802465.png" group-title="Découverte",Mayday: Catastrophe Aérienne
+https://jmp2.uk/plu-686e74c777ed3360cb6908bf.m3u8
+#EXTINF:-1 tvg-chno="710" tvg-logo="https://images.pluto.tv/channels/61fc0df14159c40007250432/colorLogoPNG.png" group-title="Découverte",Nature Time
+https://jmp2.uk/plu-61fc0df14159c40007250432.m3u8
+#EXTINF:-1 tvg-chno="711" tvg-logo="https://images.pluto.tv/channels/60925a44f0350600075a1fdc/colorLogoPNG.png" group-title="Découverte",Pluto TV Animaux
+https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8
+#EXTINF:-1 tvg-chno="712" tvg-logo="https://images.pluto.tv/channels/611e771e2f5f180007002224/colorLogoPNG.png" group-title="Découverte",Pluto TV Histoire
+https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8
+#EXTINF:-1 tvg-chno="713" tvg-logo="https://images.pluto.tv/channels/5f914f4b36d67d0007a91a04/colorLogoPNG.png" group-title="Découverte",True Crime by Pluto TV
+https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8
+#EXTINF:-1 tvg-chno="714" tvg-logo="https://i.imgur.com/43at4M2.png" group-title="Découverte",Zylo Into Crime
+https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="801" tvg-logo="https://alloforfait.fr/wp-content/uploads/2024/03/logo-bfm2-300x200.jpg" group-title="Info",BFM2
+https://d1ib1gsg71oarf.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-scp7wda722jph/BFM2_FR.m3u8
+#EXTINF:-1 tvg-chno="802" tvg-id="BFM.Business.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/BFM_Business_color.png?h=100" group-title="Info",BFM Business
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_BUSINESS/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-chno="803" tvg-logo="https://i.imgur.com/viR1wZh.png" group-title="Info",Cnews Prime
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/cnews-prime-dm.m3u8
+#EXTINF:-1 tvg-chno="804" tvg-logo="https://i.imgur.com/5A0Wnrv.png" group-title="Info",Euronews French
+https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-chno="805" tvg-logo="https://s1.dmcdn.net/u/1W-uR1gZDowPnQR9s/60x60" group-title="Info",Europe 1 TV
+https://raw.githubusercontent.com/Paradise-91/ParaTV/refs/heads/main/streams/misc/res/europe-1-tv-dm-highest.m3u8
+#EXTINF:-1 tvg-chno="806" tvg-id="France.24.fr" tvg-logo="https://i.imgur.com/yAiTedt.png" group-title="Info",France 24
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/france-24-highest.m3u8
+#EXTINF:-1 tvg-chno="807" group-title="Info",France Inter
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/france-inter-highest.m3u8
+#EXTINF:-1 tvg-chno="808" tvg-id="Le.Figaro.TV.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/LEFIGARO100x100couleur.png?h=100" group-title="Info",Le Figaro TV
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/jlQhgjXjrckUHsj-highest.m3u8
+#EXTINF:-1 tvg-chno="809" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/publicsenat-100x100.png?h=100" group-title="Info",Public Sénat
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/publicsenat/res/publicsenat-dm-highest.m3u8
+#EXTINF:-1 tvg-chno="810" tvg-id="TECH.and.CO.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/SFR100x100COLORTECHCO.png?h=100" group-title="Info",BFM Tech & Co
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TECHANDCO/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-chno="811" tvg-logo="https://i.imgur.com/hDscsNi.png" group-title="Info",TV5MONDE Info
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
+#EXTINF:-1 tvg-chno="901" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-babyboom-ddea8c-95510d-0@3x.png" group-title="Divertissement",Baby Boom
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ3ODcsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwMzg3LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtYmFieS1ib29tLTg4Mjg4OTI3LzAvYWRiYWNrL2Q4YzE0OWY1LTc2ZmYtNGRjYi05MTYxLTI4NjY1YzFhOTdjZi9XbGRSTlZwWFNYaE5lbGw1V1ZkTk1FOUVhRzFPZW14b1RWUkJlRTFxVlRGYWFrbDNUMFJvYTFreVZtMVphbVJzVGxSak5WbHFSbXBOYlZKclRqSlJlazFVYTNsUFZFRjVUMFJzYUU1RVdYZFplbFUxVFZFNldrZFdlbUV6VW5aalFUcGtNbXgxV2tjNU0yTjNPanBrTWxacC9obHMtc2QubTN1OCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6ImQ4YzE0OWY1LTc2ZmYtNGRjYi05MTYxLTI4NjY1YzFhOTdjZiJ9.1nAlmH2l_rnJ2u-ng0sM7_W7D4XaOD9gBRiek5tZEMs/v1/v2l/prd-v2l-baby-boom-88288927/0/adback/d8c149f5-76ff-4dcb-9161-28665c1a97cf/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="902" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-stream_dals-cef0f9-cb74d2-0@3x.png" group-title="Divertissement",Danse Avec Les Stars TV
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ3ODUsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwMzg1LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtZGFuc2UtYXZlYy1sZXMtc3RhcnMtMDA0NTc2MzUvMC9hZGJhY2svY2E0ZTVkMzMtN2I4ZC00YTZjLWEwYjQtZTIxNTMwYWJlMjEzL1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiY2E0ZTVkMzMtN2I4ZC00YTZjLWEwYjQtZTIxNTMwYWJlMjEzIn0.D1A2tDQE3q6Uc1vWtHu1J0CGXFdpOjQ03YOe3FzS3Ss/v1/v2l/prd-v2l-danse-avec-les-stars-00457635/0/adback/ca4e5d33-7b8d-4a6c-a0b4-e21530abe213/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="903" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-famille-nombreuse-xxl-accb7a-0e402c-0@3x.png" group-title="Divertissement",Familles Nombreuses La Vie Xxl
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ3ODMsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwMzgzLCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtbGVzLWZhbWlsbGVzLW5vbWJyZXVzZXMtMTY2MTc5MDQvMC9hZGJhY2svYzMzZjQ1MWEtM2IwZi00ODA5LWFjY2MtNTc3OTQzZGYzMTEwL1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiYzMzZjQ1MWEtM2IwZi00ODA5LWFjY2MtNTc3OTQzZGYzMTEwIn0.mlLzi5PgPUFvyOEHE6QFyv0W7GauowMxxL4HydeFdfc/v1/v2l/prd-v2l-les-familles-nombreuses-16617904/0/adback/c33f451a-3b0f-4809-accc-577943df3110/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="904" tvg-logo="https://images.pluto.tv/channels/6a1ea44109705ebdf73b7c49/colorLogoPNG_1782459640532.png" group-title="Divertissement",House of Creators
+https://jmp2.uk/plu-6a1ea44109705ebdf73b7c49.m3u8
+#EXTINF:-1 tvg-chno="905" tvg-logo="https://images.pluto.tv/channels/60549e98061b5f000776866a/colorLogoPNG.png" group-title="Divertissement",Instant Saga
+https://jmp2.uk/plu-60549e98061b5f000776866a.m3u8
+#EXTINF:-1 tvg-chno="906" tvg-logo="https://images.pluto.tv/channels/60afa1508284e60007163c08/colorLogoPNG_1746816067794.png" group-title="Divertissement",Juste pour Rire GAGS
+https://jmp2.uk/plu-60afa1508284e60007163c08.m3u8
+#EXTINF:-1 tvg-chno="907" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-b6b3e2-34c903-0@3x.png" group-title="Divertissement",Les Enfoirés
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MDAsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDAwLCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtbGVzLWVuZm9pcmVzLTM1NjU0MDE1LzAvYWRiYWNrL2QxYzNiYTNjLWQwNTItNDhkYi05ODg2LTExMTAyNzI0MWMwNy9XbGRSTlZwWFNYaE5lbGw1V1ZkTk1FOUVhRzFPZW14b1RWUkJlRTFxVlRGYWFrbDNUMFJvYTFreVZtMVphbVJzVGxSak5WbHFSbXBOYlZKclRqSlJlazFVYTNsUFZFRjVUMFJzYUU1RVdYZFplbFUxVFZFNldrZFdlbUV6VW5aalFUcGtNbXgxV2tjNU0yTjNPanBrTWxacC9obHMtc2QubTN1OCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6ImQxYzNiYTNjLWQwNTItNDhkYi05ODg2LTExMTAyNzI0MWMwNyJ9.5JznHYOL_j611siQaO1cmytzF7V-5OOKmo9nWaFkuHk/v1/v2l/prd-v2l-les-enfoires-35654015/0/adback/d1c3ba3c-d052-48db-9886-111027241c07/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="908" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-les-plus-belles-vacances-7154d5-d66cad-0@3x.png" group-title="Divertissement",Les Plus Belles Vacances
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MTAsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDEwLCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtY2FwLXN1ci1sZXMtdmFjYW5jZXMtMzM4Nzc2MDQvMC9hZGJhY2svODFkZDE1NzAtZjJjOC00NDRiLWJlMmMtMjk5MmI3NmIzM2VkL1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiODFkZDE1NzAtZjJjOC00NDRiLWJlMmMtMjk5MmI3NmIzM2VkIn0.N4QrmLsg3KvRQM7jpm_RDbG8APLN8fC5AOD6hTLZeOQ/v1/v2l/prd-v2l-cap-sur-les-vacances-33877604/0/adback/81dd1570-f2c8-444b-be2c-2992b76b33ed/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="909" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-9ab8f5-08064c-779091-0@3x.png" group-title="Divertissement",Les Restos Du Cœur
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MjMsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDIzLCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtbGVzLXJlc3Rvcy1kdS1jb2V1ci01OTg5NDAyMS8wL2FkYmFjay8xZjRhNmY5ZS1lMzhhLTQwNTItYjdjNi1iYjcxZjI2NDJiYTIvV2xkUk5WcFhTWGhOZWxsNVdWZE5NRTlFYUcxT2VteG9UVlJCZUUxcVZURmFha2wzVDBSb2Exa3lWbTFaYW1Sc1RsUmpOVmxxUm1wTmJWSnJUakpSZWsxVWEzbFBWRUY1VDBSc2FFNUVXWGRaZWxVMVRWRTZXa2RXZW1FelVuWmpRVHBrTW14MVdrYzVNMk4zT2pwa01sWnAvaGxzLXNkLm0zdTgiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiIxZjRhNmY5ZS1lMzhhLTQwNTItYjdjNi1iYjcxZjI2NDJiYTIifQ.cZyLoTebNxa2n4ACjFwru8skcU8PETa1hOX4J-MhOHc/v1/v2l/prd-v2l-les-restos-du-coeur-59894021/0/adback/1f4a6f9e-e38a-4052-b7c6-bb71f2642ba2/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="910" tvg-logo="https://images.pluto.tv/channels/652d0b756208700008d758ad/colorLogoPNG.png" group-title="Divertissement",Les Z'amours
+https://jmp2.uk/plu-652d0b756208700008d758ad.m3u8
+#EXTINF:-1 tvg-chno="911" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-165684-6d3792-0@3x.png" group-title="Divertissement",Lolywood TV
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MTksImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDE5LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtbG9seXdvb2QtMTY3Mzk0NTEvMC9hZGJhY2svYjY3NTlkZTYtMTkzMS00NTE4LWEyMWYtNTRmY2YzZDE3NjZmL1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiYjY3NTlkZTYtMTkzMS00NTE4LWEyMWYtNTRmY2YzZDE3NjZmIn0.ud_R7MfrIykctdzveykxk3IgwF6UeYvX7P6FvXvmqOo/v1/v2l/prd-v2l-lolywood-16739451/0/adback/b6759de6-1931-4518-a21f-54fcf3d1766f/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="912" tvg-logo="https://images.pluto.tv/channels/5f8ed6d569d2d4000864a976/colorLogoPNG.png" group-title="Divertissement",Louis La Brocante
+https://jmp2.uk/plu-5f8ed6d569d2d4000864a976.m3u8
+#EXTINF:-1 tvg-chno="913" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-mamans-et-celebres-b0e78f-a3c532-0@3x.png" group-title="Divertissement",Mamans & Célèbres TV
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MjksImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDI5LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtbWFtYW5zLWFuZC1jZWxlYnJlcy0wODI0MDQ1OC8wL2FkYmFjay9jYjIxMWQxNi0yMjQwLTQ5MGMtOWI5Zi1iNjFiZDMwNGQxYmYvV2xkUk5WcFhTWGhOZWxsNVdWZE5NRTlFYUcxT2VteG9UVlJCZUUxcVZURmFha2wzVDBSb2Exa3lWbTFaYW1Sc1RsUmpOVmxxUm1wTmJWSnJUakpSZWsxVWEzbFBWRUY1VDBSc2FFNUVXWGRaZWxVMVRWRTZXa2RXZW1FelVuWmpRVHBrTW14MVdrYzVNMk4zT2pwa01sWnAvaGxzLXNkLm0zdTgiLCJzdWIiOiJlNzIwMzhjMzU5NDg0MDc1YjgzOGUwNjY5NWI3ZDQ5NiIsInZpZGVvaWQiOiJjYjIxMWQxNi0yMjQwLTQ5MGMtOWI5Zi1iNjFiZDMwNGQxYmYifQ.G5ASqCYQRyIDQkpLQpVr3_DwFoQHv0wLSP4--H6F29k/v1/v2l/prd-v2l-mamans-and-celebres-08240458/0/adback/cb211d16-2240-490c-9b9f-b61bd304d1bf/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="914" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-mask-singer-57b73b-404787-0@3x.png" group-title="Divertissement",Mask Singer
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ3NzksImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwMzc5LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtcmV2aXZlei1saW50ZWdyYWwtbWFzay1zaW5nZXItOTE4Mjg3OTQvMC9hZGJhY2svODllMDViNjEtMTc1Mi00NjEzLWJlMGQtMjg3ZGFjOWVlZjkxL1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiODllMDViNjEtMTc1Mi00NjEzLWJlMGQtMjg3ZGFjOWVlZjkxIn0.rDMvG31VkuWuHiMITBCuXw8gbTy9hopFzFUZ1tQY3WU/v1/v2l/prd-v2l-revivez-lintegral-mask-singer-91828794/0/adback/89e05b61-1752-4613-be0d-287dac9eef91/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="915" tvg-logo="https://i.imgur.com/X1g4fzg.png" group-title="Divertissement",Mieux
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/mieux-highest.m3u8
+#EXTINF:-1 tvg-chno="916" tvg-logo="https://images.pluto.tv/channels/66d722d31878f200081c2c64/colorLogoPNG.png" group-title="Divertissement",Most Haunted
+https://jmp2.uk/plu-66d722d31878f200081c2c64.m3u8
+#EXTINF:-1 tvg-chno="917" tvg-logo="https://images.pluto.tv/channels/5f8ed3892ed7bb000741a1d2/colorLogoPNG.png" group-title="Divertissement",Pluto TV Inside
+https://jmp2.uk/plu-5f8ed3892ed7bb000741a1d2.m3u8
+#EXTINF:-1 tvg-chno="918" tvg-logo="https://images.pluto.tv/channels/5f8ed9461b35690007a0bc3a/colorLogoPNG.png" group-title="Divertissement",Pluto TV Paranormal
+https://jmp2.uk/plu-5f8ed9461b35690007a0bc3a.m3u8
+#EXTINF:-1 tvg-chno="919" tvg-logo="https://images.pluto.tv/channels/678f891a3de7c8cf94765b01/colorLogoPNG_1782908038932.png" group-title="Divertissement",Pluto TV Stand Up
+https://jmp2.uk/plu-678f891a3de7c8cf94765b01.m3u8
+#EXTINF:-1 tvg-chno="920" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-99432b-475c46-0@3x.png" group-title="Divertissement",Star Academy TV
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MDYsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDA2LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12Mmwtc3Rhci1hY2FkZW15LTcwNjcxNjY4LzAvYWRiYWNrLzEyOTViOTg2LWE3MGMtNDg1NS1hOTg1LTdhOTM2ZDg0ZmM4MS9XbGRSTlZwWFNYaE5lbGw1V1ZkTk1FOUVhRzFPZW14b1RWUkJlRTFxVlRGYWFrbDNUMFJvYTFreVZtMVphbVJzVGxSak5WbHFSbXBOYlZKclRqSlJlazFVYTNsUFZFRjVUMFJzYUU1RVdYZFplbFUxVFZFNldrZFdlbUV6VW5aalFUcGtNbXgxV2tjNU0yTjNPanBrTWxacC9obHMtc2QubTN1OCIsInN1YiI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwidmlkZW9pZCI6IjEyOTViOTg2LWE3MGMtNDg1NS1hOTg1LTdhOTM2ZDg0ZmM4MSJ9.-gSEGTN3KJjfkIUUMnCF4C9Ak8fLHE2WIiCqkYIStg8/v1/v2l/prd-v2l-star-academy-70671668/0/adback/1295b986-a70c-4855-a985-7a936d84fc81/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="921" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-super-nanny-86e3c9-bb2632-0@3x.png" group-title="Divertissement",Super Nanny
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MjcsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDI3LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12Mmwtc3VwZXItbmFubnktMTQ5NzcyNTUvMC9hZGJhY2svOTQ2MTRkYmEtMTBmMy00OWVhLTg1ZmEtZGM2MTZkMjMxMWE5L1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiOTQ2MTRkYmEtMTBmMy00OWVhLTg1ZmEtZGM2MTZkMjMxMWE5In0.9rOcgCV-fqfZEQyOJilXHsqwNcAuIjPpAqsSju9BpFw/v1/v2l/prd-v2l-super-nanny-14977255/0/adback/94614dba-10f3-49ea-85fa-dc616d2311a9/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="922" tvg-logo="https://images.pluto.tv/channels/612e044c970e6f00083bcf3b/colorLogoPNG.png" group-title="Divertissement",Y'a que la vérité qui compte
+https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8
+#EXTINF:-1 tvg-chno="1001" tvg-logo="https://i.imgur.com/HQZQyWt.png" group-title="Jeunesse",Adn TV+
+https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8
+#EXTINF:-1 tvg-chno="1002" tvg-logo="https://images.pluto.tv/channels/60b4c17a81e29300071d3a39/colorLogoPNG.png" group-title="Jeunesse",Avatar
+https://jmp2.uk/plu-60b4c17a81e29300071d3a39.m3u8
+#EXTINF:-1 tvg-chno="1003" tvg-logo="https://images.pluto.tv/channels/686e7499e0ecf0e0cc25dbe3/colorLogoPNG_1765805978819.png" group-title="Jeunesse",Barbie & Friends
+https://jmp2.uk/plu-686e7499e0ecf0e0cc25dbe3.m3u8
+#EXTINF:-1 tvg-chno="1004" tvg-logo="https://images.pluto.tv/channels/5ffc8c345822750007e167de/colorLogoPNG.png" group-title="Jeunesse",Bob l'éponge
+https://jmp2.uk/plu-5ffc8c345822750007e167de.m3u8
+#EXTINF:-1 tvg-chno="1005" tvg-logo="https://i.imgur.com/RgKaoe4.png" group-title="Jeunesse",Caillou
+https://do7nccdsswstc.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-1aso0bc668saa/a5233c83-f772-4a81-959a-45ec7877ef61/5.m3u8
+#EXTINF:-1 tvg-chno="1006" tvg-logo="https://images.pluto.tv/channels/62f3e8ad2a8e8000077b013d/colorLogoPNG_1797235221585.png" group-title="Jeunesse",Detective Conan
+https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8
+#EXTINF:-1 tvg-chno="1007" tvg-logo="https://i.imgur.com/lA9UFMG.png" group-title="Jeunesse",Gong
+https://amg01596-gongnetworks-gong-ono-vh5f2.amagi.tv/1080p-vtt/index.m3u8
+#EXTINF:-1 tvg-chno="1008" tvg-logo="https://images.pluto.tv/channels/5f8ecc7aa44d9c00081fca29/colorLogoPNG.png" group-title="Jeunesse",iCarly TV
+https://jmp2.uk/plu-5f8ecc7aa44d9c00081fca29.m3u8
+#EXTINF:-1 tvg-chno="1009" tvg-logo="https://images.pluto.tv/channels/611e75226b7f420007c3f319/colorLogoPNG.png" group-title="Jeunesse",Inazuma Eleven
+https://jmp2.uk/plu-611e75226b7f420007c3f319.m3u8
+#EXTINF:-1 tvg-chno="1010" tvg-logo="https://images.pluto.tv/channels/686e74b0e48af72bc266e798/colorLogoPNG_1765806081318.png" group-title="Jeunesse",Mattel Junior
+https://jmp2.uk/plu-686e74b0e48af72bc266e798.m3u8
+#EXTINF:-1 tvg-chno="1011" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-robocar-e4bb28-3f1b6b-0@3x.png" group-title="Jeunesse",Mighty Express
+https://fast-hls.cdn-0.diff.tf1.fr/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaXAiOiIxNTkuMjYuMTEyLjEwOCIsImNtY2QiOiIiLCJleHAiOjE3OTgzMzQ4MjUsImdpZCI6ImU3MjAzOGMzNTk0ODQwNzViODM4ZTA2Njk1YjdkNDk2IiwiaWF0IjoxNzk4MzIwNDI1LCJpc3MiOiJkZWxpdmVyeSIsIm1heGIiOjAsInN0ZW0iOiIvdjEvdjJsL3ByZC12MmwtbWlnaHR5LWV4cHJlc3MtNDQwOTIyNDgvMC9hZGJhY2svYTlkNGY4MjgtOTQxNy00ZmI3LTk5YzQtZDFlMTcwZTEwMjg2L1dsZFJOVnBYU1hoTmVsbDVXVmROTUU5RWFHMU9lbXhvVFZSQmVFMXFWVEZhYWtsM1QwUm9hMWt5Vm0xWmFtUnNUbFJqTlZscVJtcE5iVkpyVGpKUmVrMVVhM2xQVkVGNVQwUnNhRTVFV1hkWmVsVTFUVkU2V2tkV2VtRXpVblpqUVRwa01teDFXa2M1TTJOM09qcGtNbFpwL2hscy1zZC5tM3U4Iiwic3ViIjoiZTcyMDM4YzM1OTQ4NDA3NWI4MzhlMDY2OTViN2Q0OTYiLCJ2aWRlb2lkIjoiYTlkNGY4MjgtOTQxNy00ZmI3LTk5YzQtZDFlMTcwZTEwMjg2In0.dBLJpqn0R9OcbYuyvW06DjwyxjcjO0HdGljp5ia3TkA/v1/v2l/prd-v2l-mighty-express-44092248/0/adback/a9d4f828-9417-4fb7-99c4-d1e170e10286/WldRNVpXSXhNell5WVdNME9EaG1OemxoTVRBeE1qVTFaakl3T0Roa1kyVm1ZamRsTlRjNVlqRmpNbVJrTjJRek1Ua3lPVEF5T0RsaE5EWXdZelU1TVE6WkdWemEzUnZjQTpkMmx1Wkc5M2N3OjpkMlZp/hls-hd.m3u8
+#EXTINF:-1 tvg-chno="1012" tvg-logo="https://images.pluto.tv/channels/6a43b36c71cbfff7dca50cf3/colorLogoPNG_1788185290630.png" group-title="Jeunesse",Mr. Bean
+https://jmp2.uk/plu-6a43b36c71cbfff7dca50cf3.m3u8
+#EXTINF:-1 tvg-chno="1013" tvg-logo="https://images.pluto.tv/channels/662a63275a402e00086bc8a5/colorLogoPNG.png" group-title="Jeunesse",Olive & Tom
+https://jmp2.uk/plu-662a63275a402e00086bc8a5.m3u8
+#EXTINF:-1 tvg-chno="1014" tvg-logo="https://images.pluto.tv/channels/6380c94947c72b0007ee9a13/colorLogoPNG_1765795729899.png" group-title="Jeunesse",One Piece
+https://jmp2.uk/plu-6380c94947c72b0007ee9a13.m3u8
+#EXTINF:-1 tvg-chno="1015" tvg-logo="https://images.pluto.tv/channels/691b3669c48674840c3b832a/colorLogoPNG_1784711289744.png" group-title="Jeunesse",Pluto TV ANIME GO!
+https://jmp2.uk/plu-691b3669c48674840c3b832a.m3u8
+#EXTINF:-1 tvg-chno="1016" tvg-logo="https://images.pluto.tv/channels/69aadcdb6c0414a7ecb56ede/colorLogoPNG_1784711119803.png" group-title="Jeunesse",Pluto TV Anime Retro
+https://jmp2.uk/plu-69aadcdb6c0414a7ecb56ede.m3u8
+#EXTINF:-1 tvg-chno="1017" tvg-logo="https://images.pluto.tv/channels/5f8ecb336537e8000764a17f/colorLogoPNG_1748328452590.png" group-title="Jeunesse",Pluto TV Junior
+https://jmp2.uk/plu-5f8ecb336537e8000764a17f.m3u8
+#EXTINF:-1 tvg-chno="1018" tvg-logo="https://images.pluto.tv/channels/654a58dbf9cc82000868f0fb/colorLogoPNG_1750151456889.png" group-title="Jeunesse",Pluto TV Kids Classics
+https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8
+#EXTINF:-1 tvg-chno="1019" tvg-logo="https://images.pluto.tv/channels/611e6ddc7fcd580007d1eb5f/colorLogoPNG_1748852055317.png" group-title="Jeunesse",Pluto TV Kids Club
+https://jmp2.uk/plu-611e6ddc7fcd580007d1eb5f.m3u8
+#EXTINF:-1 tvg-chno="1020" tvg-logo="https://images.pluto.tv/channels/5f92b625c1ffbc0007e60c37/colorLogoPNG-1608309673073.png" group-title="Jeunesse",Pluto TV Kids Collection
+https://jmp2.uk/plu-5f92b625c1ffbc0007e60c37.m3u8
+#EXTINF:-1 tvg-chno="1021" tvg-logo="https://images.pluto.tv/channels/611e6a9b4bb5790007a6f0f8/colorLogoPNG.png" group-title="Jeunesse",Pluto TV Retro Toons
+https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8
+#EXTINF:-1 tvg-chno="1022" tvg-logo="https://images.pluto.tv/channels/5f8eb99ff17815000784a3b0/colorLogoPNG_1750752089382.png" group-title="Jeunesse",Pluto TV  Teen
+https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8
+#EXTINF:-1 tvg-chno="1023" tvg-logo="https://images.pluto.tv/channels/5f8ecc1b37867f00071469e9/colorLogoPNG.png" group-title="Jeunesse",Tortues Ninja TV
+https://jmp2.uk/plu-5f8ecc1b37867f00071469e9.m3u8
+#EXTINF:-1 tvg-chno="1024" tvg-logo="https://images.pluto.tv/channels/6130d9c712c2b000070abb50/colorLogoPNG.png" group-title="Jeunesse",Yu-Gi-Oh!
+https://jmp2.uk/plu-6130d9c712c2b000070abb50.m3u8
+#EXTINF:-1 tvg-chno="1101" tvg-logo="https://i.imgur.com/CUVAi4u.png" group-title="Musique",Trace Latina
+https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="1102" tvg-logo="https://i.imgur.com/DLIbUMx.png" group-title="Musique",Trace Urban
+https://amg01131-tracetv-amg01131c1-rakuten-us-1081.playouts.now.amagi.tv/playlist/amg01131-tracetvfast-traceurban-rakutenus/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Levoyagedanslalune" group-title="VOD · Classiques",Le Voyage dans la Lune (1902)
+https://archive.org/download/Levoyagedanslalune/Le_voyage_dans_la_lune_A_trip_to_the_moon__Georges_Mlis_1902_512kb.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/TheGeneral1926" group-title="VOD · Classiques",Le Mécano de la Générale (1926)
+https://archive.org/download/TheGeneral1926/The_General_1926_720p.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/lost_world" group-title="VOD · Classiques",Le Monde perdu (1925)
+https://archive.org/download/lost_world/lost_world.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/ThePhantomoftheOpera" group-title="VOD · Classiques",Le Fantôme de l’Opéra (1925)
+https://archive.org/download/ThePhantomoftheOpera/Phantom_of_the_Opera_512kb.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E01 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S01.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E02 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S02.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E03 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S03.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E04 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S04.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E05 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S05.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E06 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S06.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E07 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S07.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E08 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S08.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E09 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S09.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E10 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S10.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E11 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S11.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E13 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S13.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E14 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S14.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E15 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S15.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E16 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S16.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E17 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S17.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E18 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S18.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E19 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S19.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E20 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S20.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E21 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S21.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E22 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S22.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E23 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S23.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E24 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S24.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E25 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S25.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E26 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S26.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E27 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S27.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E28 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S28.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E29 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S29.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E30 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S30.mp4
+#EXTINF:-1 tvg-logo="https://archive.org/services/img/Sherlock_Holmes_1954" group-title="VOD · Sherlock Holmes",Sherlock Holmes (1954) · E31 · VO
+https://archive.org/download/Sherlock_Holmes_1954/S31.mp4

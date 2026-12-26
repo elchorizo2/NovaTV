@@ -1,0 +1,51 @@
+#EXTM3U x-tvg-url="https://epgshare01.online/epgshare01/epg_ripper_FR1.xml.gz"
+#EXTINF:-1 tvg-chno="1" tvg-id="TF1.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TF1_color.png?h=100" group-title="TNT",TF1
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/Xt6VJaZdlz6LU9k-highest.m3u8
+#EXTINF:-1 tvg-chno="2" tvg-id="France.2.fr" tvg-logo="https://i.imgur.com/EbEL7U8.png" group-title="TNT",France 2
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/backup/res/france2-highest.m3u8
+#EXTINF:-1 tvg-chno="3" tvg-id="France.3.fr" tvg-logo="https://i.imgur.com/PWbIICf.png" group-title="TNT",France 3
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/backup/res/france3-highest.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-id="France.4.fr" tvg-logo="https://i.imgur.com/9GibmAI.png" group-title="TNT",France 4
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/france-4-highest.m3u8
+#EXTINF:-1 tvg-chno="5" tvg-id="France.5.fr" tvg-logo="https://i.imgur.com/h0TcqHE.png" group-title="TNT",France 5
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/backup/res/france5-highest.m3u8
+#EXTINF:-1 tvg-chno="6" tvg-id="M6.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/M6100x100.png?h=100" group-title="TNT",M6
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-id="Arte.fr" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine_arte-5637da-a7b07d-0@3x.png" group-title="TNT",Arte
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/FmEzdyNTHvmVuWH9-highest.m3u8
+#EXTINF:-1 tvg-chno="8" tvg-id="LCP-AN-PS.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/LCP100x100.png?h=100" group-title="TNT",LCP
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/lcp-public-senat-highest.m3u8
+#EXTINF:-1 tvg-chno="9" tvg-id="W9.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/W9_color.png?h=100" group-title="TNT",W9
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="10" tvg-id="TMC.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TMC_color.png?h=100" group-title="TNT",TMC
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/uhh65lQlaCk8XTQn-highest.m3u8
+#EXTINF:-1 tvg-chno="11" tvg-id="TFX.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TFX_color.png?h=100" group-title="TNT",TFX
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/o9SvuMUMMDyuu7Y-highest.m3u8
+#EXTINF:-1 tvg-chno="12" tvg-id="Gulli.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/GULLI100x100.png?h=100" group-title="TNT",Gulli
+https://origin-m6web.live.6cloud.fr/out/v1/6play/6play-gulli/cmaf_q2hyb21h/hls-short-sd.m3u8
+#EXTINF:-1 tvg-chno="13" tvg-id="BFM.TV.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/BFM_TV_color.png?h=100" group-title="TNT",BFM TV
+https://ncdn-live-bfm.pfd.sfr.net/shls/LIVE$BFM_TV/index.m3u8?start=LIVE&end=END
+#EXTINF:-1 tvg-chno="14" tvg-id="CNews.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/CNews_color.png?h=100" group-title="TNT",CNews
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/res/cnews-clair-hd-highest.m3u8
+#EXTINF:-1 tvg-chno="15" tvg-id="LCI.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/LCI_color.png?h=100" group-title="TNT",LCI
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/KkMbzijgcI25BSxD-highest.m3u8
+#EXTINF:-1 tvg-chno="16" tvg-id="France.info.fr" tvg-logo="https://i.imgur.com/hwaz7xG.png" group-title="TNT",France Info
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/francetv/res/franceinfo-highest.m3u8
+#EXTINF:-1 tvg-chno="17" tvg-id="CStar.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/CStar_color.png?h=100" group-title="TNT",CStar
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/canalplus/res/cstar-dm-highest.m3u8
+#EXTINF:-1 tvg-chno="18" tvg-id="T18.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/img/apps/chaines/logos/T18100x100.png?h=100" group-title="TNT",T18
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/res/t18-dm-highest.m3u8
+#EXTINF:-1 tvg-chno="19" tvg-id="NOVO19.fr" tvg-logo="https://photos.tf1.fr/0/40/logo-chaine-2-e9fde7-2f16e5-0@3x.png" group-title="TNT",NOVO19
+https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/DxbBq7O2Ez4M/res/UsDrhIE6ctPP3-highest.m3u8
+#EXTINF:-1 tvg-chno="20" tvg-id="TF1.Séries-Films.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/TF1_Series_Films_color.png?h=100" group-title="TNT",TF1 Séries Films
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="21" tvg-id="L'Equipe.fr" tvg-logo="https://i.imgur.com/t35zhM9.png" group-title="TNT",L'Équipe
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+#EXTINF:-1 tvg-chno="22" tvg-id="6ter.fr" tvg-logo="https://static-cdn.tv.sfr.net/data/logos/tv_services/6ter_color.png?h=100" group-title="TNT",6ter
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-chno="23" tvg-id="RMC.STORY.fr" tvg-logo="https://upload.wikimedia.org/wikipedia/fr/thumb/4/43/Logo_RMC_Story_2025.png/960px-Logo_RMC_Story_2025.png" group-title="TNT",RMC Story
+https://d15aro46bnpfm8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fqkqiax1078up/RMC_Story_FR.m3u8
+#EXTINF:-1 tvg-chno="24" tvg-id="RMC.Découverte.fr" tvg-logo="https://fr.themedialeader.com/wp-content/uploads/2026/01/RMCD-LOGO-BLANC-1LIGNE-COLOR-BG-2025-RVB.png" group-title="TNT",RMC Découverte
+https://d16zzycxcd0m0r.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-hixvx5kymecr9/RMC_Decouverte_FR.m3u8
+#EXTINF:-1 tvg-chno="25" tvg-logo="https://img1.dc2.oqee.net/channel_pictures/3606/w512" group-title="TNT",RMC Life
+https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8
